@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Trivia Game</title>
+    <script src="https://cdn.jsdelivr.net/npm/qrcode/build/qrcode.min.js"></script>
+</head>
+<body>
+    <h1>Trivia Game</h1>
+    <div id="game-lobby">
+        <h2>Scan to Join</h2>
+        <canvas id="qr-code"></canvas>
+    </div>
+    <div id="game-screen" style="display: none;">
+        <button id="start-button">Start Game</button>
+        <h2 id="question"></h2>
+        <div id="options"></div>
+        <div id="scoreboard">
+            <h3>Scoreboard</h3>
+            <ul id="players"></ul>
+        </div>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
